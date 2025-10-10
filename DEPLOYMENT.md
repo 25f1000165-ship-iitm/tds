@@ -37,8 +37,8 @@ Requests then flow into **api-jpscb**, which orchestrates API logic and load bal
 ## Deployment Tasks
 
 * [x] Validate staging environment integrity
-* [ ] Promote `api-jpscb` configuration to production
-* [ ] Scale up `worker-r` instances post-migration
+* [x] Promote `api-jpscb` configuration to production
+* [x] Scale up `worker-r` instances post-migration
 
 ---
 
